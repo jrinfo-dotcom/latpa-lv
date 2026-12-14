@@ -248,7 +248,7 @@
     }
     items.sort(function(a,b){ return (b.date||'').localeCompare(a.date||''); });
     el.innerHTML = items.map(function(item){
-      var img = item.photo ? ('<img src="' + item.photo + '" alt="" style="width:100%; max-width:480px; border-radius:6px; display:block; margin:10px 0;">') : '';
+      var img = item.photo ? ('<img src="' + item.photo + '" alt="" style="width:100%; max-width:260px; border-radius:6px; display:block; margin:10px 0;">') : '';
       return '<div class="link-row" style="display:block;">' +
         '<h3>' + (item.title||'') + '</h3>' +
         '<p style="color:var(--ink-soft); font-size:0.85rem; margin:4px 0;">' + (item.date||'') + '</p>' +
