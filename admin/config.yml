@@ -23,6 +23,7 @@ collections:
             fields:
               - {label: "Virsraksts", name: "title", widget: "string"}
               - {label: "Datums", name: "date", widget: "date", format: "YYYY-MM-DD"}
+              - {label: "Foto (nav obligāti)", name: "photo", widget: "image", required: false}
               - {label: "Kopsavilkums", name: "summary", widget: "text"}
 
   - name: "padome"
