@@ -1,8 +1,16 @@
 {
   "members": [
     {
-      "name": "Marija Kožarina",
+      "name": "Marija Kožarina (SocIntegra)",
       "role": "SocIntegra valdes priekšsēdētāja un vides piekļūstamības eksperte Latvijā.  Viņas profesionālā pieredze aptver taktilo karšu, maketu un zīmju izstrādi, kā arī muzeju darbinieku un gidu apmācību programmu veidošanu, lai uzlabotu kultūras un vides pieejamību cilvēkiem ar redzes traucējumiem."
+    },
+    {
+      "name": "Eva Fedorenko (Syncmer)",
+      "role": "Līdzdibinātāja, vecākā projektu vadītāja. Syncmer ir Latvijas lokalizācijas un audioprodukcijas studija, kas nodarbojas ar dublēšanu, aizkadra tulkošanu, subtitrēšanu, kā arī video un skaņas pēcapstrādi."
+    },
+    {
+      "name": "Mairita Jaunašane (Syncmer)",
+      "role": "Lokalizācijas studijas Syncmer līdzīpašniece un vadītāja (CEO / vecākā projektu vadītāja)"
     }
   ]
 }
